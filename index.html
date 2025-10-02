@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mika Agloro — Personal Website</title>
+  <meta name="description" content="Personal website showcasing skills, projects, and contact information." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Go to home">Mika Agloro</a>
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Hi — I'm <span class="accent">Mika Agloro</span></h1>
+          <p class="hero__subtitle">A web developer / designer / CSS Student of University of Northern Philippines who builds accessible and responsive websites using HTML & CSS.</p>
+          <p class="hero__cta">
+            <a href="#projects" class="btn">See my work</a>
+            <a href="#resume" class="btn btn--ghost">View resume</a>
+          </p>
+        </div>
+
+        <!-- simple SVG placeholder avatar (replace with your image file) -->
+        <figure class="hero__image" aria-hidden="true">
+          <svg width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Avatar placeholder">
+            <rect width="160" height="160" rx="14" fill="#f3f4f6"></rect>
+            <g transform="translate(20,18)" fill="#d1d5db">
+              <circle cx="60" cy="40" r="30"></circle>
+              <rect x="10" y="80" width="100" height="40" rx="10"></rect>
+            </g>
+          </svg>
+          <figure class="hero__image">
+            <img src="images/profile.jpg" alt="Photo of Your Name" width="200" height="200">
+        </figure>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="resume" aria-label="Resume">
+      <div class="container">
+        <h2 class="section-title">Resume</h2>
+
+        <div class="resume__grid">
+          <div class="resume__col">
+            <h3>Education</h3>
+            <ul>
+              <li><strong>Degree / Program</strong> — University of Northern Philippines (2023 &mdash; 2026). Bachelor of Science and Computer Science.</li>
+              <li><strong>High School</strong> — Narvacan National Central High School (2017 &mdash; 2023).</li>
+            </ul>
+
+            <h3>Skills</h3>
+            <p>HTML5 · CSS3 · Responsive design · Accessibility (a11y) · Figma · Git & GitHub</p>
+
+            <h3>Contact</h3>
+            <p>Email: <a href="mailto:your.email@example.com">mikaagloro@gmail.com</a><br />
+               Location: Orence Narvacan Ilocos Sur</p>
+          </div>
+
+          <div class="resume__col">
+            <h3>Work Experience</h3>
+            <article class="job">
+              <h4>Role — Project Developer – Lost and Found System (Find IT) School Project</h4>
+              <p class="job__meta">January 2025 – March 2025</p>
+              <p>Im the front end for this project.</p>
+            </article>
+
+            <article class="job">
+              <h4>Role — Internship / Project</h4>
+              <p class="job__meta">Month Year &mdash; Month Year</p>
+              <p>Short description. Link to Capstone project 1: <a href="#projects">Capstone Project 1 (see Projects)</a></p>
+            </article>
+
+            <h3>Certifications (optional)</h3>
+            <p>Example: Certificate name — Issuer — Year</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects" aria-label="Projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <p class="section-sub">A selection of projects and coursework. Click a project to view or link to its repo/demo.</p>
+
+        <div class="projects__grid">
+          <!-- Project card example -->
+          <article class="project-card">
+           <img src="images/project1.png" alt="Screenshot of Capstone Project 1" class="project-card__img">
+              <h3 class="project-card__title">Capstone Project 1</h3>
+              <p class="project-card__desc">This project is a Rock, Paper, Scissors game built using HTML, CSS, and JavaScript. It provides an interactive way for players to challenge the computer in the classic hand game.
+                 The interface includes three main buttons—Rock, Paper, and Scissors—that allow the player to make a choice. The computer then randomly selects its move, and the results are displayed with both text and corresponding icons.
+                 The game also keeps track of scores for both the player and the computer, making it competitive and engaging. A Restart button is available to reset the game and start fresh at any time. The design uses a bold background with styled buttons for a fun and playful look. 
+                 This project showcases basic DOM manipulation, event handling, and randomization in JavaScript, making it a great beginner-friendly programming exercise..</p>
+              </p
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="images/project2.png" alt="Screenshot of Project 2" class="project-card__img">
+              <h3 class="project-card__title">Project 2</h3>
+              <p class="project-card__desc">This project is a Lost and Found Management System designed to help students and staff easily report, track, and recover lost items. The system features a clean dashboard where users can browse items by categories such as Electronics, Bags, Clothing, Documents, School Supplies, and Personal Items.
+                 A powerful search and filter function allows users to quickly find specific lost or found belongings based on time, location, or status. Recent reports are displayed with details including the item name, category, location, report time, and status (Lost, Found, Active, Pending, or Claimed). 
+                 Notifications and alerts are integrated to keep users updated on item status changes. The system also includes an Analytics page for tracking item trends and recovery rates. By organizing reports and making updates transparent, this project enhances efficiency, reduces stress, and improves the chances of returning lost belongings to their rightful owners.</p>
+            </div>
+          </article>
+
+          <!-- add more projects as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about" aria-label="About me">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>Hello! My name is Mika, and I am passionate about technology and creative problem-solving.I enjoy building clean, user-friendly websites that focus on both design and functionality.
+        My background includes hands-on experience with HTML, CSS, and basic JavaScript, as well as design tools like Figma. I believe that good design should be simple, accessible, and enjoyable for everyone.
+        In addition to web development, I am also interested in exploring software development and emerging technologies. I have worked on several projects, including academic capstones, that allowed me to combine technical skills with creativity.
+        Outside of coding, I enjoy hobbies such as watching movies, gaming, and exploring new ideas for digital projects. I value teamwork and collaboration, but I am also comfortable working independently to meet goals and deadlines.
+        My long-term goal is to grow as a developer and contribute to projects that make a positive impact. I am always eager to learn, take on challenges, and improve both my technical and personal skills.</p>
+
+        <h3>Interests</h3>
+        <ul>
+          <li>Web development and UI/UX</li>
+          <li>Arts like paintings, sketching and drawings</li>
+          <li>Finance</li>
+          <li>Business</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" aria-label="Contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p>If you’d like to get in touch: email me at <a href="mailto:your.email@example.com">mikaagloro@gmail.com</a> or connect on <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>.</p>
+
+        <dl class="contact__list">
+          <dt>Email</dt>
+          <dd><a href="mailto:your.email@example.com">mikaagloro@gmail.com</a></dd>
+
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/mika01-05" target="_blank" rel="noopener">github.com/mika01-05</a></dd>
+
+          <dt>Location</dt>
+          <dd>Orence Narvacan Ilocos Sur</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p>© <span id="year">2025</span> Mika Agloro — Built with HTML &amp; CSS. <a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
